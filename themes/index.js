@@ -3,7 +3,7 @@ export const themes = {
     title_color: "2f80ed",
     icon_color: "4c71f2",
     text_color: "434d58",
-    bg_color: "fffefe",
+    bg_color: "ffffff",
     border_color: "e4e2e2",
   },
   default_repocard: {
@@ -43,7 +43,7 @@ export const themes = {
     title_color: "fff",
     icon_color: "79ff97",
     text_color: "9f9f9f",
-    bg_color: "151515",
+    bg_color: "1C1C1D",
   },
   radical: {
     title_color: "fe428e",
